@@ -19,11 +19,11 @@ https://doi.org/10.24432/C55S3H
   - Kümeleme: K-means++ (k=2), PCA ve t-SNE ile görselleştirme
 
 ## Çalıştırma
-1. Veri dosyasını UCI sayfasından indirin: `default_of_credit_card_clients.xls`
+1. 1. Veri dosyası depoda mevcuttur: `default_of_credit_card_clients.xls` (indirip kullanın). Kaynak: UCI, DOI yukarıda.
 2. Defteri Google Colab'da açın.
 3. Çalışma zamanı → Tümünü çalıştır. İlk hücre veri dosyasını yüklemenizi ister.
 
-Notlar: Rastgelelik `random_state=42` ile sabittir. Regresyon bölümündeki ilk Random Forest hücresi 10 dakikadan fazla sürebilir.
+Notlar: Rastgelelik `random_state=42` ile sabittir. Regresyon bölümündeki ilk Random Forest hücresinin çalışması fazla sürebilir.
 
 ---
 
@@ -46,9 +46,9 @@ https://doi.org/10.24432/C55S3H
   - Clustering: K-means++ (k=2), visualized with PCA and t-SNE
 
 ## How to run
-1. Download the data file from the UCI page: `default_of_credit_card_clients.xls`
+1. The data file is included in this repo: `default_of_credit_card_clients.xls` (download it and use it). Source: UCI, DOI above.
 2. Open the notebook in Google Colab.
 3. Runtime -> Run all. The first cell asks you to upload the data file.
 
-Notes: All randomness is fixed with `random_state=42`. The first Random Forest cell in the regression section may take more than 10 minutes.
+Notes: All randomness is fixed with `random_state=42`. The first Random Forest cell in the regression section may take more time.
 
